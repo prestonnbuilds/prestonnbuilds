@@ -2,7 +2,7 @@
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header.gif">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.gif">
-  <img src="assets/header-light.gif" width="100%" alt="Preston N. — Founder, Tutor & Hyperpolyglot. Say hello in English, Japanese, Spanish, Mandarin, French, Portuguese and Korean.">
+  <img src="assets/header-light.gif" width="100%" alt="Preston N. — Polymath, Tutor, & Hyperpolyglot. Play Beats Simulation™. Say hello in English, Japanese, Spanish, Mandarin, French, Portuguese and Korean.">
 </picture>
 </a>
 
