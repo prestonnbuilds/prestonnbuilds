@@ -140,9 +140,9 @@ In one year I reached conversational fluency in Spanish and French while complet
 
 | | Credential | Issuer | |
 | :-- | :-- | :-- | :-- |
-| 01 | **Intermediate Machine Learning** | Kaggle | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/intermediate-machine-learning) |
-| 02 | **Advanced SQL** | Kaggle | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/advanced-sql) |
-| 03 | **JLPT N2 (CEFR B2) Japanese-Language Proficiency Certificate** | The Japan Foundation | ID N2A156406A |
+| 01 | **Intermediate Machine Learning** | Kaggle · Oct 2026 | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/intermediate-machine-learning) |
+| 02 | **Advanced SQL** | Kaggle · Oct 2026 | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/advanced-sql) |
+| 03 | **JLPT N2 (CEFR B2) Japanese-Language Proficiency Certificate** | The Japan Foundation · Jan 2013 | ID N2A156406A |
 | 04 | **Japanese CEFR Level C2 · Strømmen** | Strommen Inc. · Dec 2026 | ID JLT-6B138A1C · [View credential ↗](https://strommeninc.com/cert/6B138A1C140C4/) |
 | 05 | **Preply Language Teaching Certificate** | Preply · Dec 2024 | ID 8w3jx1tmut · [View credential ↗](https://preply-tutors-academy.thinkific.com/certificates/8w3jx1tmut) |
 
