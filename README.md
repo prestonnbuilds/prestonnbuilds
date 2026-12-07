@@ -126,9 +126,11 @@ In one year I reached conversational fluency in Spanish and French while complet
 
 | Degree | School | Dates |
 | :-- | :-- | :-- |
+| **Foreign Languages and Literatures, General** | University of Tennessee System · Nashville, TN | Dec 2026 – Present |
 | **MS, Information Technology** · 4.0 / 4.0 GPA | University of the People · Pasadena, CA | Apr 2025 – Jun 2026 |
 | **BS, Computer Science** | Middle Tennessee State University · Murfreesboro, TN | Aug 2015 – Dec 2018 |
 | **BS, Mass Communication** | Middle Tennessee State University · Murfreesboro, TN | Aug 2007 – Dec 2012 |
+| **Asian Studies Program** | Kansai Gaidai University · Hirakata City, Osaka, Japan | Aug 2008 – Dec 2008 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/credentials.png">
@@ -140,7 +142,22 @@ In one year I reached conversational fluency in Spanish and French while complet
 | :-- | :-- | :-- | :-- |
 | 01 | **Intermediate Machine Learning** | Kaggle | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/intermediate-machine-learning) |
 | 02 | **Advanced SQL** | Kaggle | [View credential ↗](https://www.kaggle.com/learn/certification/prestonnbuilds/advanced-sql) |
-| 03 | **JLPT N2 · 日本語能力試験新二級** | The Japan Foundation | ID N2A156406A |
+| 03 | **JLPT N2 (CEFR B2) Japanese-Language Proficiency Certificate** | The Japan Foundation | ID N2A156406A |
+| 04 | **Japanese CEFR Level C2 · Strømmen** | Strommen Inc. · Dec 2026 | ID JLT-6B138A1C · [View credential ↗](https://strommeninc.com/cert/6B138A1C140C4/) |
+| 05 | **Preply Language Teaching Certificate** | Preply · Dec 2024 | ID 8w3jx1tmut · [View credential ↗](https://preply-tutors-academy.thinkific.com/certificates/8w3jx1tmut) |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/volunteer.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/volunteer-light.png">
+  <img src="assets/volunteer-light.png" width="100%" alt="Volunteer — Giving back">
+</picture>
+
+| Role | Organization | Date |
+| :-- | :-- | :-- |
+| **Student Volunteer** | Middle Tennessee State University | Jul 2012 |
+
+Disaster and humanitarian relief summer program held in affected areas of Japan’s Tōhoku (“Northeastern”) region, in collaboration with Fukushima University.<br>
+In the news: [WMOT | Top Stories | MTSU Students Aid in Japan Disaster Recovery ↗](https://www.wmot.org/top-stories/2012-06-04/mtsu-students-aid-in-japan-disaster-recovery)
 
 <a href="https://www.linkedin.com/in/prestonnn">
   <picture>
@@ -162,7 +179,7 @@ In one year I reached conversational fluency in Spanish and French while complet
 <b>Languages</b>
 <table>
 <tr><td>English</td><td>Native</td></tr>
-<tr><td>Japanese</td><td>Full professional (JLPT N2)</td></tr>
+<tr><td>Japanese</td><td>Full professional (JLPT N2 Certified)</td></tr>
 <tr><td>Spanish</td><td>Professional (Duolingo Score 129)</td></tr>
 <tr><td>Mandarin Chinese</td><td>Professional (Duolingo Score 129)</td></tr>
 <tr><td>French</td><td>Professional (Duolingo Score 129)</td></tr>
