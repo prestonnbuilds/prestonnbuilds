@@ -86,6 +86,12 @@ In one year I reached conversational fluency in Spanish and French while complet
 </details>
 
 <details>
+<summary><b>Monthly JLPT Study Group</b> &nbsp;·&nbsp; Meetup Organizer &nbsp;·&nbsp; December 2026 – Present</summary>
+<p>I organize the Monthly Japanese Language Proficiency Study Group (“月1回の日本語能力試験勉強会”), which meets once a month in Franklin, Tennessee, to prepare for the JLPT. Members review exam materials, practice speaking, and share study tips. Beginners, advanced learners, and Japanese teachers are all welcome.</p>
+<p><a href="https://www.meetup.com/monthly-jlpt-study-group">View the group on Meetup ↗</a></p>
+</details>
+
+<details>
 <summary><b>Preply</b> &nbsp;·&nbsp; English Tutor &nbsp;·&nbsp; December 2024 – Present</summary>
 <p>Delivered <b>4,000+ personalized 1‑on‑1 English sessions</b> to adult learners and professionals across the Americas, Europe, Africa, and Asia, helping them speak fluently and confidently in months rather than years.</p>
 <ul>
@@ -126,7 +132,6 @@ In one year I reached conversational fluency in Spanish and French while complet
 
 | Degree | School | Dates |
 | :-- | :-- | :-- |
-| **Foreign Languages and Literatures, General** | University of Tennessee System · Nashville, TN | Dec 2026 – Present |
 | **MS, Information Technology** · 4.0 / 4.0 GPA | University of the People · Pasadena, CA | Apr 2025 – Jun 2026 |
 | **BS, Computer Science** | Middle Tennessee State University · Murfreesboro, TN | Aug 2015 – Dec 2018 |
 | **BS, Mass Communication** | Middle Tennessee State University · Murfreesboro, TN | Aug 2007 – Dec 2012 |
